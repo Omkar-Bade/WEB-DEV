@@ -1,0 +1,41 @@
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 0px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    padding: 20px;
+    text-align: center;
+}
+
+body {
+    background-color: #fff;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+
+}
+
+h1 {
+    text-align: center;
+}
+
+form{
+    margin:auto;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+
+.error{
+    display: flex;
+    color: #ff0000;
+    font-weight: bold;
+    margin-top: 10px;
+    justify-content: center;
+}

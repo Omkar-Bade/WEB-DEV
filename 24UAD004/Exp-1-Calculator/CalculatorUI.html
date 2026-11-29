@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="Calculatorstyle.css">
+        <title>Calculator</title>
+    </head>
+    <body>
+        <h1>Calculator</h1>
+        <div>
+        <table>  
+            <from>
+                <input type="text" class="large-input" placeholder="Type here..." id='DIKSHA'>
+            </from>
+            <tr>
+                <td><button onclick="addvalue('%')">%</button></td>
+                <td><button type = "button" onclick="clearEntry()">C</button></td>
+                <td><button type = "button" onclick="clearEntry()">AC</button></td>
+                <td><button type = "button" onclick="backspace()">&#9003;</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addvalue('7')">7</button></td>
+                <td><button onclick="addvalue('8')">8</button></td>
+                <td><button onclick="addvalue('9')">9</button></td>
+                <td><button onclick="addvalue('+')">+</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addvalue('4')">4</button></td>
+                <td><button onclick="addvalue('5')">5</button></td>
+                <td><button onclick="addvalue('6')">6</button></td>
+                <td><button onclick="addvalue('-')">-</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addvalue('1')">1</button></td>
+                <td><button onclick="addvalue('2')">2</button></td>
+                <td><button onclick="addvalue('3')">3</button></td>
+                <td><button onclick="addvalue('*')">*</button></td>
+            </tr> 
+             <tr>
+                <td><button onclick="addvalue('/')">/</button></td>
+                <td><button onclick="addvalue('0')">0</button></td>
+                <td><button onclick="addvalue('.')">.</button></td>
+                <td><button onclick="Calculate()">=</button></td>
+            </tr>    
+              
+         </div>    
+        </table>
+        <script src="CalculatorJS.js">
+        </script>
+    </body>
+</html>

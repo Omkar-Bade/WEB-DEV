@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="stylesheet" type="text/css" href="Style.css">
+</head>
+<body>
+    <div class="container">
+         <h1>Registration Form</h1>
+        <form class="form" id="registrationForm">
+            <input type="text" id="name"  placeholder="Full Name" required>
+            <div class="error" id="NameRequired"></div>
+
+            <input type="email" id="email" placeholder="Email" required>
+            <div class="error" id="EmailRequired"></div>
+
+            <input type="password" id="password"  placeholder="Password" required>
+            <div class="error" id="PasswordRequired"></div>
+
+            <input type="text" id="phone"  placeholder="Contact Number" required>
+            <div class="error" id="PhoneRequired"></div>
+
+            <select id="country">
+                <option value="">Select Country</option>
+                <option value="India">India</option>
+                <option value ="USA">USA</option>
+                <option value="NEW YORK">NEW YORK</option>
+                <option value="Japan">Japan</option>
+                <option value="Canada">Canada</option>
+                <option value="UK">UK</option>
+            </select>
+
+
+            <button type="submit"> submit </button>
+            <div class="success" id="Successfully Submitted"></div>
+
+</form>
+</div>
+<script src="Form.js"></script>
+</body>
+</html>

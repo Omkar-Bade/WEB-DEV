@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    padding: 12px 24px;
+}
+
+table {
+    margin: 0 auto;
+}
+button {
+    padding: 20px 40px; 
+    background-color: rgb(240, 221, 113);
+}
+.large-input {
+  width: 100%;       
+  max-width: 400px;  
+  height: 20px;    
+  padding: 20px;     
+  font-size: 18px;   
+  box-sizing: border-box;
+}
