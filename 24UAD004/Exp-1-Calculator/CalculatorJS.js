@@ -1,4 +1,4 @@
-let vdisplay = document.getElementById('DIKSHA');
+let vdisplay = document.getElementById('Omkar');
 console.log(vdisplay.value)
 
 function addvalue(num){
