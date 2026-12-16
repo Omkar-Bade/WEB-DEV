@@ -20,15 +20,15 @@ console.log('The length of array is :', arr.length)
 var arr2 = [12,14,56,57]
  
 //Pop method
-var c = arr2.pop()
+var c = arr2.pop() // retrives last element of the array (ie. 57)
 console.log('poped element is :', c)
 console.log('Array 2 after removing a top element :',arr2)
 
 //Push method
-arr2.push(100)
+arr2.push(100) // Adds the new element at the end of the array 
 console.log('Array 2 after pushing the new element',arr2)
 
-// Shift Method )Opposite of Pop method) => it removes the first element of the array 
+// Shift Method ) Opposite of Pop method) => it removes the first element of the array 
 var d = arr2.shift()
 console.log('Shifted element:',d)
 console.log('Array 2 after shifty method :', arr2)

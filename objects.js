@@ -4,7 +4,7 @@ var person = {
     firstName : "Omkar",
     lastName : "Bade",
     age : 20,
-    oensCar : false
+    ownsCar : false
 }
 
 console.log(person)
