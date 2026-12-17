@@ -1,4 +1,4 @@
-// loops are the statements that we can use to control a flow of the program and to do some repeative tasks
+// loops are the control statements that we can use to control a flow of the program and to do some repeative tasks
 var a = 'Hello world'
 
 for(var i = 0; i<10; i++){
